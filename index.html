@@ -3090,8 +3090,104 @@
         </div>
       </div>
 
+      <!-- Single Items Add-on Grid (필요한 것만 골라 담는 개별 단품 4종) -->
+      <div class="mt-10 glass-panel rounded-3xl p-6 sm:p-8 border border-slate-800/90 bg-slate-950/70 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-800/80 pb-4">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-[11px] font-bold">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>개별 단품 메뉴 · 필요한 항목만 가볍게 시작</span>
+            </div>
+            <h3 class="text-base sm:text-xl font-extrabold text-white">
+              패키지가 부담스럽다면? <span class="text-emerald-300">원하는 것만 1개씩 단품 신청</span>
+            </h3>
+          </div>
+          <span class="text-[11px] text-slate-400 shrink-0">✓ VAT 별도 · 추후 패키지 업그레이드 가능</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Item 1: 홈페이지 단독 -->
+          <div class="rounded-2xl p-4 bg-slate-900/80 border border-slate-700/70 hover:border-emerald-400/50 transition-all flex flex-col justify-between space-y-3">
+            <div class="space-y-2">
+              <span class="inline-block text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 font-bold">서버 고정비 0원</span>
+              <h4 class="text-sm font-extrabold text-white">모바일 홈페이지 단독</h4>
+              <div class="flex items-baseline gap-1">
+                <span class="text-xl font-black text-white font-mono">30</span>
+                <span class="text-xs font-bold text-slate-300">만 원</span>
+                <span class="text-[10px] text-slate-400">(1회)</span>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">
+                5~6섹션 모바일 원페이지 · 전화/카톡 연결 · 소유권 100% 이관 (수정 2회 포함)
+              </p>
+            </div>
+            <button onclick="selectPackage('개별 단품: 모바일 홈페이지 단독 (30만원)')" class="w-full py-2 rounded-xl bg-slate-800 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-bold text-[11px] transition-all">
+              홈페이지 단독 신청 ➔
+            </button>
+          </div>
+
+          <!-- Item 2: 지도·검색 노출 세팅 -->
+          <div class="rounded-2xl p-4 bg-slate-900/80 border border-slate-700/70 hover:border-sky-400/50 transition-all flex flex-col justify-between space-y-3">
+            <div class="space-y-2">
+              <span class="inline-block text-[10px] px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 font-bold">국내·외국인 동시</span>
+              <h4 class="text-sm font-extrabold text-white">지도·검색 노출 세팅</h4>
+              <div class="flex items-baseline gap-1">
+                <span class="text-xl font-black text-sky-300 font-mono">15</span>
+                <span class="text-xs font-bold text-slate-300">만 원</span>
+                <span class="text-[10px] text-slate-400">(1회)</span>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">
+                네이버 플레이스 대표 키워드·메뉴 최적화 + 구글맵 영·중문 등록 + 당근 비즈 프로필 세팅
+              </p>
+            </div>
+            <button onclick="selectPackage('개별 단품: 지도·검색 노출 세팅 (15만원)')" class="w-full py-2 rounded-xl bg-slate-800 hover:bg-sky-500/20 text-sky-300 border border-sky-500/30 font-bold text-[11px] transition-all">
+              지도·검색 세팅 신청 ➔
+            </button>
+          </div>
+
+          <!-- Item 3: AI 숏폼 단품 -->
+          <div class="rounded-2xl p-4 bg-slate-900/80 border border-slate-700/70 hover:border-amber-400/50 transition-all flex flex-col justify-between space-y-3">
+            <div class="space-y-2">
+              <span class="inline-block text-[10px] px-2 py-0.5 rounded-full bg-amber-400/15 text-amber-300 font-bold">4대 채널 배포</span>
+              <h4 class="text-sm font-extrabold text-white">AI 숏폼 제작 &amp; 배포</h4>
+              <div class="flex items-baseline gap-1 flex-wrap">
+                <span class="text-xs text-slate-400 font-bold">1편</span>
+                <span class="text-xl font-black text-amber-300 font-mono">8</span>
+                <span class="text-xs font-bold text-slate-300">만 원</span>
+                <span class="text-[10px] text-amber-200/80">(3편 20만)</span>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">
+                기획·대본·편집 원스톱 제작 + 유튜브·인스타·틱톡·네이버클립 4대 채널 동시 배포
+              </p>
+            </div>
+            <button onclick="selectPackage('개별 단품: AI 숏폼 제작 (1편 8만원 / 3편 20만원)')" class="w-full py-2 rounded-xl bg-slate-800 hover:bg-amber-400/20 text-amber-300 border border-amber-400/30 font-bold text-[11px] transition-all">
+              AI 숏폼 단품 신청 ➔
+            </button>
+          </div>
+
+          <!-- Item 4: 네이버 블로그 단품 -->
+          <div class="rounded-2xl p-4 bg-slate-900/80 border border-slate-700/70 hover:border-emerald-400/50 transition-all flex flex-col justify-between space-y-3">
+            <div class="space-y-2">
+              <span class="inline-block text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 font-bold">지역 키워드 상위</span>
+              <h4 class="text-sm font-extrabold text-white">네이버 최적화 블로그</h4>
+              <div class="flex items-baseline gap-1 flex-wrap">
+                <span class="text-xs text-slate-400 font-bold">1건</span>
+                <span class="text-xl font-black text-white font-mono">5</span>
+                <span class="text-xs font-bold text-slate-300">만 원</span>
+                <span class="text-[10px] text-emerald-300/90">(4건 18만)</span>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">
+                지역·업종 맞춤 키워드 분석 + 모바일 가독성 서식·이미지 최적화 포스팅 발행
+              </p>
+            </div>
+            <button onclick="selectPackage('개별 단품: 네이버 최적화 블로그 (1건 5만원 / 4건 18만원)')" class="w-full py-2 rounded-xl bg-slate-800 hover:bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-bold text-[11px] transition-all">
+              블로그 단품 신청 ➔
+            </button>
+          </div>
+        </div>
+      </div>
+
       <p class="text-center text-[11px] text-slate-500 mt-5">
-        * 모든 초기 구축 및 월간 구독 금액은 부가세(VAT) 별도 기준이며, 런칭 후 원치 않으시면 매달 나가는 고정 유지보수·서버 비용이 전혀 발생하지 않습니다.
+        * 모든 초기 구축·월간 구독·개별 단품 금액은 부가세(VAT) 별도 기준이며, 런칭 후 원치 않으시면 매달 나가는 고정 유지보수·서버 비용이 전혀 발생하지 않습니다.
       </p>
 
     </div>
@@ -3608,6 +3704,12 @@
                   <option value="월간 베이직 (월 30만원)">[월 30만원] 월간 베이직 (블로그 월 2건 + AI 숏폼 월 2편)</option>
                   <option value="월간 프로 (월 50만원)">[인기 · 월 50만원] 월간 프로 (블로그 월 4건 + AI 숏폼 월 4편 + 플레이스 관리)</option>
                   <option value="월간 글로벌 (월 70만원)">[월 70만원] 월간 글로벌 (블로그 월 8건 + AI 숏폼 월 8편 + 샤오홍슈 운영)</option>
+                </optgroup>
+                <optgroup label="개별 단품 서비스 (필요한 것만 선택)">
+                  <option value="개별 단품: 모바일 홈페이지 단독 (30만원)">[단품 30만원] 모바일 홈페이지 단독 (5~6섹션 · 서버비 0원)</option>
+                  <option value="개별 단품: 지도·검색 노출 세팅 (15만원)">[단품 15만원] 지도·검색 노출 세팅 (플레이스 + 구글맵 + 당근)</option>
+                  <option value="개별 단품: AI 숏폼 제작 (1편 8만원 / 3편 20만원)">[단품 8만원~] AI 숏폼 제작 &amp; 4대 채널 배포 (3편 20만원)</option>
+                  <option value="개별 단품: 네이버 최적화 블로그 (1건 5만원 / 4건 18만원)">[단품 5만원~] 네이버 최적화 블로그 포스팅 (4건 18만원)</option>
                 </optgroup>
                 <optgroup label="맞춤 상담">
                   <option value="통합 마케팅 무료 컨설팅">통합 마케팅 1:1 맞춤 상담 신청하기</option>
