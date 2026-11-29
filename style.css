@@ -511,15 +511,68 @@ body.light-theme select {
   border-color: #E2E8F0 !important;
 }
 
-/* Gradient overrides for light mode readability */
-body.light-theme .bg-gradient-to-b.from-\[\#050C1A\].via-\[\#0A1931\].to-\[\#050C1A\] {
+/* Gradient & Dark Hex Background Overrides for Light Mode Readability (Global Fix) */
+body.light-theme section[class*="from-slate-9"],
+body.light-theme section[class*="from-[#0"],
+body.light-theme section[class*="bg-[#0"] {
   background: linear-gradient(to bottom, #F8FAFC 0%, #F1F5F9 50%, #F8FAFC 100%) !important;
+  background-color: #F8FAFC !important;
 }
-body.light-theme .bg-gradient-to-br.from-\[\#030712\].to-\[\#0F172A\] {
-  background: linear-gradient(135deg, #F8FAFC 0%, #F1F5F9 100%) !important;
+
+body.light-theme div[class*="from-slate-9"]:not(.absolute):not(footer *),
+body.light-theme div[class*="from-[#0"]:not(.absolute):not(footer *),
+body.light-theme div[class*="bg-[#0"]:not(.absolute):not(footer *) {
+  background: linear-gradient(to bottom, #FFFFFF 0%, #F8FAFC 100%) !important;
+  background-color: #FFFFFF !important;
 }
-body.light-theme .bg-[#0F172A]/90 {
-  background-color: rgba(255, 255, 255, 0.9) !important;
+
+/* Highlighted Premium / Pro cards in Light Mode (soft warm ivory tint) */
+body.light-theme div.border-amber-400\/80,
+body.light-theme div.border-amber-400\/60 {
+  background: linear-gradient(to bottom, #FFFBEB 0%, #FFFFFF 100%) !important;
+  border-color: #F59E0B !important;
+}
+
+/* Comparison table header bar & soft badges in Light Mode */
+body.light-theme thead,
+body.light-theme .glass-panel > div[class*="border-b"][class*="bg-"] {
+  background: #F1F5F9 !important;
+}
+
+/* Ensure amber/sky secondary texts stay legible on light cards */
+body.light-theme .text-amber-200\/90,
+body.light-theme .text-amber-200\/80,
+body.light-theme .text-amber-200\/70 {
+  color: #B45309 !important;
+}
+body.light-theme .text-sky-200\/70,
+body.light-theme .text-sky-200 {
+  color: #0369A1 !important;
+}
+body.light-theme .text-emerald-400 {
+  color: #059669 !important;
+}
+body.light-theme .text-purple-300 {
+  color: #7C3AED !important;
+}
+
+/* Keep primary CTA buttons crisp in Light Mode */
+body.light-theme button.bg-amber-400,
+body.light-theme button[class*="from-amber-400"] {
+  background: linear-gradient(to right, #F59E0B, #D97706) !important;
+  color: #FFFFFF !important;
+}
+body.light-theme button.bg-amber-400 *,
+body.light-theme button[class*="from-amber-400"] * {
+  color: #FFFFFF !important;
+}
+body.light-theme button[class*="bg-slate-800"] {
+  background-color: #F1F5F9 !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+body.light-theme button[class*="bg-slate-800"]:hover {
+  background-color: #E2E8F0 !important;
 }
 
 /* Footer Legibility Rules for Light Theme */
