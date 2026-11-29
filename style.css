@@ -717,10 +717,8 @@ body.light-theme .slider-control-btn:disabled {
 }
 
 /* Light Theme overrides for new sections */
-body.light-theme .bg-gradient-to-b.from-\[\#0A1931\]\/60.to-\[\#050C1A\],
-body.light-theme .bg-gradient-to-b.from-\[\#0A1931\]\/60.to-\[\#050C1A\] * {
+body.light-theme .bg-gradient-to-b.from-\[\#0A1931\]\/60.to-\[\#050C1A\] {
   background: linear-gradient(to bottom, rgba(224, 242, 254, 0.4) 0%, #F8FAFC 100%) !important;
-  color: revert !important;
 }
 
 body.light-theme .bg-\[\#050C1A\] {
