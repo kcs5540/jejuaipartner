@@ -340,13 +340,15 @@ function sendChatMessage() {
     let aiAnswer = '사장님! 문의하신 사항은 제주AI파트너 AI 엔진이 즉시 대본과 채널 세팅에 반영해 드립니다.';
     
     if (userText.includes('홈페이지') || userText.includes('웹') || userText.includes('사이트')) {
-      aiAnswer = '소상공인 전용 홈페이지 제작은 단일 30만 원(VAT 별도)에 100% 모바일 반응형 SPA, SEO 검색등록, 온라인 상담예약, 셀프 데이터 허브까지 일체 포함하여 제작해 드립니다!';
-    } else if (userText.includes('샤오홍슈') || userText.includes('중국')) {
-      aiAnswer = '중국어 번역 및 샤오홍슈/따종디엔핑 태그 작업은 [월간 숏폼 글로벌 플랜]에서 계정 프로필 세팅부터 100% 자동 대행됩니다!';
-    } else if (userText.includes('가격') || userText.includes('비용')) {
-      aiAnswer = '소상공인 홈페이지 제작 30만 원(1회), 월간 숏폼 국내 구독 29만 원/월, 글로벌 구독 39만 원/월 등 거품 없는 가격으로 제공됩니다.';
+      aiAnswer = '서버 고정비 0원 모바일 홈페이지 단독은 30만 원(1회), 블로그·AI 숏폼까지 포함한 초기 구축 패키지는 40만·60만·80만 원(VAT 별도)으로 제작해 드립니다!';
+    } else if (userText.includes('샤오홍슈') || userText.includes('중국') || userText.includes('외국인')) {
+      aiAnswer = '다국어(한·영·중) 홈페이지와 샤오홍슈·구글맵 세팅은 [AI 글로벌 마케팅(1회 80만 원)] 및 [월간 글로벌 구독(월 70만 원)]으로 원스톱 지원됩니다!';
+    } else if (userText.includes('가격') || userText.includes('비용') || userText.includes('요금')) {
+      aiAnswer = '1회 초기 구축은 40/60/80만 원(홈페이지 단독 30만 원), 선택형 무약정 월간 구독은 월 30/50/70만 원, 맞춤 웹앱·프로그램 개발은 100만 원~ (VAT 별도)입니다!';
+    } else if (userText.includes('개발') || userText.includes('프로그램') || userText.includes('앱')) {
+      aiAnswer = '정보처리기사 김철수 대표가 예약·회원·관리자 시스템, 모바일 웹앱, AI 업무 자동화 프로그램을 100만 원~(별도 협의)부터 직접 설계·개발해 드립니다!';
     } else if (userText.includes('시간') || userText.includes('기간')) {
-      aiAnswer = '홈페이지 제작은 평균 2~3일 내 완료되며, 숏폼 콘텐츠는 자료 업로드 후 24시간~48시간 이내에 완제품이 채널에 업로드됩니다.';
+      aiAnswer = '모바일 홈페이지 제작은 자료 수급 후 평균 3~5일 이내 완료되며, 블로그·AI 숏폼은 자료 전달 후 24~48시간 이내에 발행됩니다.';
     }
 
     const aiMsg = document.createElement('div');
