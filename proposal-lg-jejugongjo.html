@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>LG 제주공조 | 당근마켓 지역 밀착 홍보·운영 및 예약 상담 시스템 구축 제안서 - 제주AI파트너</title>
+
+  <!-- Open Graph (카카오톡 링크 미리보기 최적화) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="제주AI파트너 B2B 맞춤 제안서" />
+  <meta property="og:title" content="[제안서] LG 제주공조 당근마켓 홍보·운영 & 예약 상담 시스템 구축" />
+  <meta property="og:description" content="제주 숙박업·사회복지시설 보조사업 맞춤 2-Track 당근 타겟 광고 + 전용 예약 상담 홈페이지 올인원 제안 (초기 구축비 0원 · 월 50만원)" />
+  <meta property="og:image" content="https://www.jejuaipartner.com/og-image.jpg" />
+  <meta property="og:url" content="https://www.jejuaipartner.com/proposal-lg-jejugongjo" />
+
+  <!-- Pretendard 폰트 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #0f2137;
+      --navy-mid: #1b3658;
+      --orange: #ff6f0f;
+      --orange-dark: #e55b00;
+      --orange-soft: #fff5ee;
+      --orange-border: #ffd6b8;
+      --teal: #0e7c7b;
+      --teal-soft: #edf8f8;
+      --slate: #475569;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --bg: #eef2f6;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+      background-color: var(--bg);
+      color: #1e293b;
+      line-height: 1.65;
+      padding: 28px 14px 60px;
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    /* 상단 유틸 바 */
+    .top-actions {
+      max-width: 920px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-brand {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-brand .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--orange);
+      display: inline-block;
+    }
+
+    .btn-print {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-print:hover {
+      background: var(--navy-mid);
+      transform: translateY(-1px);
+    }
+
+    /* 메인 문서 컨테이너 */
+    .doc {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 22px;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.1);
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    /* ==================== HERO / COVER ==================== */
+    .hero {
+      background: linear-gradient(150deg, #0b1829 0%, #152d4d 58%, #1e3f69 100%);
+      color: #fff;
+      padding: 46px 44px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -80px;
+      right: -70px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 111, 15, 0.34) 0%, rgba(255, 111, 15, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: -90px;
+      left: -70px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(14, 124, 123, 0.28) 0%, rgba(14, 124, 123, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 111, 15, 0.2);
+      border: 1px solid rgba(255, 111, 15, 0.55);
+      color: #ffb07a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 13px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-date {
+      font-size: 13px;
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    .hero-client {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffa15f;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: 34px;
+      font-weight: 900;
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero-title .hl {
+      color: #ff8a3d;
+    }
+
+    .hero-desc {
+      font-size: 15.5px;
+      color: #d6e0ec;
+      line-height: 1.72;
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-pt {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 16px 15px;
+    }
+
+    .hero-pt .no {
+      font-size: 11px;
+      font-weight: 800;
+      color: #ffa15f;
+      letter-spacing: 0.05em;
+      margin-bottom: 5px;
+    }
+
+    .hero-pt .tit {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .hero-pt .txt {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .hero-meta {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-from .brand {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-from .brand span {
+      color: #ff8a3d;
+    }
+
+    .hero-from .sub {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    .hero-contact {
+      text-align: right;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      line-height: 1.65;
+    }
+
+    /* ==================== SECTIONS ==================== */
+    .section {
+      padding: 40px 44px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section:last-of-type {
+      border-bottom: none;
+    }
+
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--orange);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .sec-title {
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -0.025em;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .sec-sub {
+      font-size: 14.5px;
+      color: var(--slate);
+      margin-bottom: 22px;
+    }
+
+    /* 그리드 & 카드 */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .card-soft {
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .card-orange {
+      background: var(--orange-soft);
+      border: 1.5px solid var(--orange-border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .badge-orange { background: var(--orange); color: #fff; }
+    .badge-navy { background: var(--navy); color: #fff; }
+    .badge-teal { background: var(--teal); color: #fff; }
+
+    .card h3, .card-soft h3, .card-orange h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .card p, .card-soft p, .card-orange p,
+    .card li, .card-soft li, .card-orange li {
+      font-size: 13.5px;
+      color: #334155;
+      line-height: 1.65;
+    }
+
+    ul.clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    ul.clean-list li {
+      padding-left: 16px;
+      position: relative;
+    }
+
+    ul.clean-list li::before {
+      content: "•";
+      color: var(--orange);
+      font-weight: 900;
+      position: absolute;
+      left: 2px;
+    }
+
+    /* 비교 박스 */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .compare-old {
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .compare-new {
+      background: #fff9f5;
+      border: 1.5px solid var(--orange);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .compare-old h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: #64748b;
+      margin-bottom: 10px;
+    }
+
+    .compare-new h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--orange);
+      margin-bottom: 10px;
+    }
+
+    /* 콜아웃 */
+    .callout-teal {
+      background: var(--teal-soft);
+      border-left: 4px solid var(--teal);
+      border-radius: 0 12px 12px 0;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: #134e4a;
+      margin-top: 18px;
+    }
+
+    .callout-orange {
+      background: var(--orange-soft);
+      border-left: 4px solid var(--orange);
+      border-radius: 0 12px 12px 0;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: #7c2d12;
+      margin-top: 16px;
+    }
+
+    /* 유입 퍼널 */
+    .funnel {
+      display: grid;
+      grid-template-columns: 1fr 24px 1fr 24px 1fr 24px 1fr;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 22px;
+    }
+
+    .funnel-step {
+      background: #fff;
+      border: 1.5px solid var(--line);
+      border-radius: 14px;
+      padding: 15px 10px;
+      text-align: center;
+    }
+
+    .funnel-step.active {
+      border-color: var(--orange);
+      background: var(--orange-soft);
+    }
+
+    .funnel-step .no {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--orange);
+      margin-bottom: 4px;
+    }
+
+    .funnel-step .tit {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .funnel-step .desc {
+      font-size: 12px;
+      color: var(--slate);
+      line-height: 1.45;
+    }
+
+    .funnel-arrow {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--orange);
+    }
+
+    /* 스마트폰 목업 */
+    .mockup-grid {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .phone-frame {
+      background: #111827;
+      border-radius: 30px;
+      padding: 10px;
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+    }
+
+    .phone-screen {
+      background: #fff;
+      border-radius: 22px;
+      overflow: hidden;
+    }
+
+    .phone-top {
+      background: var(--navy);
+      color: #fff;
+      padding: 15px 14px 13px;
+      text-align: center;
+    }
+
+    .phone-top .mini {
+      font-size: 10.5px;
+      color: #ffb07a;
+      font-weight: 700;
+    }
+
+    .phone-top .ttl {
+      font-size: 14px;
+      font-weight: 800;
+      margin-top: 3px;
+    }
+
+    .phone-body {
+      padding: 14px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .form-lbl {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+      font-size: 11px;
+    }
+
+    .chip-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .chip {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 7px 5px;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .chip.on {
+      border-color: var(--orange);
+      background: var(--orange-soft);
+      color: var(--orange);
+      font-weight: 800;
+    }
+
+    .fake-input {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 7px 9px;
+      color: #94a3b8;
+      font-size: 11px;
+    }
+
+    .fake-btn {
+      background: var(--orange);
+      color: #fff;
+      border-radius: 9px;
+      padding: 10px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    /* 로드맵 테이블 */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table.roadmap {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 580px;
+    }
+
+    table.roadmap th {
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      padding: 12px 14px;
+      text-align: left;
+    }
+
+    table.roadmap td {
+      border-bottom: 1px solid var(--line);
+      padding: 13px 14px;
+      vertical-align: top;
+      color: #334155;
+    }
+
+    table.roadmap tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    /* 견적 히어로 박스 */
+    .price-hero {
+      background: linear-gradient(135deg, #0f2137 0%, #1d3c63 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 26px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .price-hero .tag {
+      display: inline-block;
+      background: var(--orange);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .price-hero h3 {
+      font-size: 21px;
+      font-weight: 900;
+      margin-bottom: 5px;
+    }
+
+    .price-hero .desc {
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    .price-hero .right {
+      text-align: right;
+    }
+
+    .price-hero .amount {
+      font-size: 34px;
+      font-weight: 900;
+      color: #ff944d;
+      line-height: 1.1;
+    }
+
+    .price-hero .unit {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-top: 5px;
+    }
+
+    /* 하단 CTA 영역 */
+    .cta-box {
+      background: var(--navy);
+      color: #fff;
+      padding: 36px 44px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .cta-box .kicker {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #ffa15f;
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+
+    .cta-box h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .cta-box p {
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    .cta-btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .cta-btn.primary {
+      background: var(--orange);
+      color: #fff;
+    }
+
+    .cta-btn.kakao {
+      background: #fee500;
+      color: #191919;
+    }
+
+    .doc-footer {
+      background: #091422;
+      color: #94a3b8;
+      padding: 18px 44px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* ==================== 모바일 반응형 ==================== */
+    @media (max-width: 768px) {
+      body {
+        padding: 14px 10px 40px;
+      }
+      .hero {
+        padding: 30px 22px 28px;
+      }
+      .hero-title {
+        font-size: 25px;
+      }
+      .hero-desc {
+        font-size: 14px;
+      }
+      .hero-points,
+      .grid-3,
+      .grid-2,
+      .compare-grid,
+      .mockup-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-contact {
+        text-align: left;
+      }
+      .section {
+        padding: 28px 20px;
+      }
+      .sec-title {
+        font-size: 20px;
+      }
+      .funnel {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .funnel-arrow {
+        transform: rotate(90deg);
+        font-size: 16px;
+        line-height: 1;
+      }
+      .phone-frame {
+        max-width: 290px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .price-hero {
+        padding: 22px 20px;
+      }
+      .price-hero .right {
+        text-align: left;
+      }
+      .price-hero .amount {
+        font-size: 28px;
+      }
+      .cta-box {
+        padding: 28px 20px;
+      }
+      .cta-btns {
+        width: 100%;
+      }
+      .cta-btn {
+        flex: 1;
+        min-width: 140px;
+      }
+      .doc-footer {
+        padding: 16px 20px;
+      }
+    }
+
+    /* ==================== 인쇄 / PDF 최적화 ==================== */
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .top-actions,
+      .cta-btns {
+        display: none !important;
+      }
+      .doc {
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+        max-width: 100%;
+      }
+      .section, .hero, .cta-box {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 바 -->
+  <div class="top-actions">
+    <div class="top-brand">
+      <span class="dot"></span>
+      <span>제주AI파트너 B2B 맞춤 제안서 · LG 제주공조 귀하</span>
+    </div>
+    <button class="btn-print" onclick="window.print()">📄 PDF 저장 / 인쇄</button>
+  </div>
+
+  <main class="doc">
+
+    <!-- ==================== COVER ==================== -->
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-top">
+          <span class="hero-pill">JEJU LOCAL MARKETING PROPOSAL</span>
+          <span class="hero-date">2026년 12월</span>
+        </div>
+
+        <div class="hero-client">수신 : LG 제주공조 담당자님 귀하</div>
+        <h1 class="hero-title">
+          제주 지역 밀착 <span class="hl">당근마켓</span><br />
+          홍보·운영 및 <span class="hl">예약 상담 시스템</span><br />
+          구축 제안서
+        </h1>
+        <p class="hero-desc">
+          단순 전단지 노출이 아닌, 제주 숙박업 사장님과 사회복지시설 원장님이
+          직접 클릭하고 <strong>30초 만에 무료 방문·내방 상담을 예약</strong>하게 만드는
+          원스톱 당근마켓 마케팅·상담 접수 파이프라인을 제안합니다.
+        </p>
+
+        <div class="hero-points">
+          <div class="hero-pt">
+            <div class="no">POINT 01</div>
+            <div class="tit">콘텐츠 전면 리디자인</div>
+            <div class="txt">기존 참고자료를 당근 유저가 멈춰 서는 제주 맞춤형 카드뉴스로 신규 제작</div>
+          </div>
+          <div class="hero-pt">
+            <div class="no">POINT 02</div>
+            <div class="tit">2-Track 정밀 타겟팅</div>
+            <div class="txt">숙박업(보조금 최대 980만)과 복지시설(최대 80% 지원)을 분리 공략</div>
+          </div>
+          <div class="hero-pt">
+            <div class="no">POINT 03</div>
+            <div class="tit">전용 예약 상담 홈페이지</div>
+            <div class="txt">연락처 노출 없이 현장방문·사무실 내방 선택형 예약폼으로 알짜 DB 확보</div>
+          </div>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-from">
+            <div class="brand">제주<span>AI</span>파트너</div>
+            <div class="sub">대표 김철수 (정보처리기사) · 사업자등록번호 110-22-77128</div>
+          </div>
+          <div class="hero-contact">
+            <div><strong>TEL</strong> 010-3306-5540</div>
+            <div><strong>EMAIL</strong> csjeju21@gmail.com</div>
+            <div><strong>WEB</strong> www.jejuaipartner.com</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== 01. 현황 진단 ==================== -->
+    <section class="section">
+      <div class="sec-kicker">01. MARKET &amp; DIAGNOSIS</div>
+      <h2 class="sec-title">왜 지금, 제주에서 ‘당근마켓’이어야 하는가?</h2>
+      <p class="sec-sub">겨울철 난방비 부담이 커지는 지금이 숙박업·사회복지시설 보조사업 홍보의 최적기입니다.</p>
+
+      <div class="grid-3">
+        <div class="card-soft">
+          <span class="badge badge-orange">최고의 타이밍</span>
+          <h3>겨울 난방비 절감 니즈 폭증</h3>
+          <p>12월~2월은 펜션·민박·요양원의 난방·온수비 부담이 정점에 달하는 시기이며, 보조사업 예산 소진 전 문의가 집중됩니다.</p>
+        </div>
+        <div class="card-soft">
+          <span class="badge badge-navy">제주 핵심 타겟 밀집</span>
+          <h3>40~60대 결정권자 상주</h3>
+          <p>제주 지역 펜션·민박 사장님과 복지시설 원장님·관리자들이 매일 접속하는 대표 생활 앱이 바로 당근마켓입니다.</p>
+        </div>
+        <div class="card-soft">
+          <span class="badge badge-teal">압도적 투자 효율</span>
+          <h3>단 1~2건 성사로 ROI 달성</h3>
+          <p>보조사업 단가가 건당 수천만 원대이므로, 당근마켓을 통해 월 1~2건만 계약되어도 마케팅 비용 대비 압도적 수익이 발생합니다.</p>
+        </div>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-old">
+          <h4>❌ 기존 전단지형 홍보의 한계</h4>
+          <ul class="clean-list">
+            <li>글자가 빼곡한 오프라인 전단지 이미지는 모바일 피드에서 <strong>0.5초 만에 스킵</strong>됨</li>
+            <li>광고에 개인 전화번호 직접 노출 시, 스팸·단순 찔러보기 전화가 많고 심리적 부담으로 이탈 발생</li>
+            <li>숙박업과 사회복지시설 메시지가 섞여 타겟 집중도 하락</li>
+            <li>광고비 대비 실제 상담이 몇 건 들어왔는지 정확한 측정 불가</li>
+          </ul>
+        </div>
+        <div class="compare-new">
+          <h4>✅ 제주AI파트너 당근 최적화 전략</h4>
+          <ul class="clean-list">
+            <li><strong>실제 제주 시공 현장 느낌 + 큰 글씨 1줄 혜택</strong> 중심의 당근 전용 카드뉴스 신규 제작</li>
+            <li><strong>연락처 노출 ZERO!</strong> 전용 홈페이지 <strong>‘예약 상담폼’</strong>으로 연결해 부담 없는 30초 상담 접수</li>
+            <li><strong>현장 방문 상담 / 사무실 내방 상담</strong> 선택 기능으로 진성 고객(알짜 DB)만 선별</li>
+            <li>노출 → 클릭 → 실제 예약 건수까지 <strong>투명한 데이터 리포트</strong> 제공</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout-teal">
+        <strong>💡 핵심 포인트:</strong> 전달해 주신 기존 자료는 사업 내용 파악용 <strong>참고 자료</strong>로만 활용하며, 당근마켓 규격(1:1 / 4:5)과 제주 지역 정서에 맞는 <strong>완전히 새로운 고효율 홍보 이미지와 카피</strong>를 제주AI파트너가 직접 기획·제작합니다.
+      </div>
+    </section>
+
+    <!-- ==================== 02. 2-Track 타겟 전략 ==================== -->
+    <section class="section">
+      <div class="sec-kicker">02. TARGET STRATEGY</div>
+      <h2 class="sec-title">2-Track 정밀 타겟팅 &amp; 원스톱 유입 구조</h2>
+      <p class="sec-sub">성격이 다른 두 가지 보조사업을 완전히 분리하여 광고 효율을 극대화합니다.</p>
+
+      <!-- 유입 퍼널 -->
+      <div class="funnel">
+        <div class="funnel-step">
+          <div class="no">STEP 01</div>
+          <div class="tit">당근 지역 광고</div>
+          <div class="desc">제주 타겟 지역<br />맞춤 카드뉴스 노출</div>
+        </div>
+        <div class="funnel-arrow">→</div>
+        <div class="funnel-step active">
+          <div class="no">STEP 02</div>
+          <div class="tit">전용 안내 홈페이지</div>
+          <div class="desc">보조금 혜택·시공사례<br />한눈에 확인 (신뢰↑)</div>
+        </div>
+        <div class="funnel-arrow">→</div>
+        <div class="funnel-step active">
+          <div class="no">STEP 03</div>
+          <div class="tit">30초 예약 상담폼</div>
+          <div class="desc">현장방문 / 사무실내방<br />원하는 방식 선택 접수</div>
+        </div>
+        <div class="funnel-arrow">→</div>
+        <div class="funnel-step">
+          <div class="no">STEP 04</div>
+          <div class="tit">실시간 상담 연결</div>
+          <div class="desc">접수 즉시 담당자 알림<br />빠른 현장실사·계약</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card" style="border-top: 4px solid var(--orange);">
+          <span class="badge badge-orange">TRACK A · 숙박업 사장님 공략</span>
+          <h3>제주 숙박시설 공기열 히트펌프 보급사업</h3>
+          <ul class="clean-list" style="margin-top:8px;">
+            <li><strong>대상:</strong> 제주 펜션, 민박, 소규모 호텔, 모텔 운영자</li>
+            <li><strong>핵심 지역 타겟:</strong> 애월·한림·조천·구좌·성산·표선·중문 등 숙박업 밀집 지역 집중 노출 (40~60대)</li>
+            <li><strong>핵심 후킹 카피(예시):</strong><br /><em>“제주 펜션·민박 사장님, 겨울 난방·온수비 확 줄이세요! 보조금 최대 980만원 · 최대 2대 지원”</em></li>
+            <li><strong>콘텐츠 방향:</strong> 제주 실제 시공 현장 사진 + LG·삼성·캐리어 비교 컨설팅 강점 부각</li>
+          </ul>
+        </div>
+
+        <div class="card" style="border-top: 4px solid var(--teal);">
+          <span class="badge badge-teal">TRACK B · 사회복지시설 공략</span>
+          <h3>사회복지시설 히트펌프 + 태양광 융합사업</h3>
+          <ul class="clean-list" style="margin-top:8px;">
+            <li><strong>대상:</strong> 노인요양시설, 장애인·아동복지시설, 지역사회 복지관 원장님 및 행정 담당자</li>
+            <li><strong>핵심 지역 타겟:</strong> 제주시·서귀포시 전역 시설 소재지 및 행정권역 타겟팅</li>
+            <li><strong>핵심 후킹 카피(예시):</strong><br /><em>“제주 요양원·복지시설 난방+온수+전기요금 해결! 정부 보조 최대 70~80% 지원 무료 상담”</em></li>
+            <li><strong>콘텐츠 방향:</strong> 국비·지방비 지원 구조 깔끔한 인포그래픽 + 설계~사후관리 책임 시공 신뢰 강조</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card-soft" style="margin-top:16px;">
+        <span class="badge badge-navy">비즈프로필 유기적(무료) 신뢰 구축</span>
+        <h3>당근 비즈프로필 정기 소식 운영 (주 2회)</h3>
+        <div class="grid-2" style="margin-top:8px;">
+          <ul class="clean-list">
+            <li><strong>시공 스토리:</strong> 제주 실제 설치 현장 사진 및 난방비 절감 포인트 소개</li>
+            <li><strong>보조금 Q&amp;A:</strong> “우리 펜션도 2대 지원되나요?”, “자부담금 산정 기준은?” 등 궁금증 해소</li>
+          </ul>
+          <ul class="clean-list">
+            <li><strong>마감 임박 안내:</strong> 보조사업 예산 소진 전 신청 체크리스트 발행으로 단골·문의 유도</li>
+            <li><strong>공식 프로필 신뢰도:</strong> 제주 전 지역 서비스 설정, 시공 앨범 정리, 예약 홈페이지 상단 고정</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. 전용 예약 상담 홈페이지 ==================== -->
+    <section class="section">
+      <div class="sec-kicker">03. RESERVATION SYSTEM</div>
+      <h2 class="sec-title">연락처 노출 없는 ‘전용 예약 상담 홈페이지’ 구축</h2>
+      <p class="sec-sub">고객이 현장 방문 상담과 사무실 내방 상담 중 편한 방식을 직접 선택해 예약하는 스마트 구조입니다.</p>
+
+      <div class="mockup-grid">
+        <!-- 모바일 예약폼 미리보기 -->
+        <div class="phone-frame">
+          <div class="phone-screen">
+            <div class="phone-top">
+              <div class="mini">LG 제주공조 공식 상담 예약</div>
+              <div class="ttl">정부 보조사업 무료 상담 신청</div>
+            </div>
+            <div class="phone-body">
+              <div>
+                <div class="form-lbl">1. 시설 유형 선택</div>
+                <div class="chip-row">
+                  <div class="chip on">숙박시설(펜션/민박)</div>
+                  <div class="chip">사회복지시설</div>
+                </div>
+              </div>
+              <div>
+                <div class="form-lbl">2. 희망 상담 방식</div>
+                <div class="chip-row">
+                  <div class="chip on">🚗 무료 현장 방문</div>
+                  <div class="chip">🏢 사무실 내방</div>
+                </div>
+              </div>
+              <div>
+                <div class="form-lbl">3. 제주 지역 / 시설명</div>
+                <div class="fake-input">예) 애월읍 OO펜션</div>
+              </div>
+              <div>
+                <div class="form-lbl">4. 성함 및 연락처</div>
+                <div class="fake-input">홍길동 / 010-0000-0000</div>
+              </div>
+              <div>
+                <div class="form-lbl">5. 희망 상담 날짜·시간</div>
+                <div class="fake-input">평일 오후 2시 이후 희망</div>
+              </div>
+              <div class="fake-btn">무료 보조금 상담 예약하기 →</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 우측 상세 설명 -->
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          <div class="card">
+            <span class="badge badge-orange">상담 방식 이원화 지원</span>
+            <h3>찾아가는 현장 상담 + 사무실 내방 상담 모두 OK</h3>
+            <ul class="clean-list">
+              <li><strong>🚗 무료 현장 방문 상담:</strong> 설치 위치·배관·용량 확인이 필요한 사장님께 제주 전 지역 직접 방문 실사 및 맞춤 견적 안내</li>
+              <li><strong>🏢 사무실 내방 상담:</strong> 직접 방문해 제품 비교(LG·삼성·캐리어) 및 보조금 서류 안내를 받고 싶은 고객을 위한 사전 예약 접수</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="badge badge-navy">전용 홈페이지 연동의 4가지 핵심 이점</span>
+            <h3>당근 기본 기능 이상의 압도적 전환율</h3>
+            <ul class="clean-list">
+              <li><strong>개인 전화번호 비노출:</strong> 불필요한 광고·스팸 전화 차단, 실제 관심 고객만 접수</li>
+              <li><strong>실시간 접수 알림:</strong> 고객이 폼을 제출하는 즉시 담당자님께 알림 전달 (골든타임 응대)</li>
+              <li><strong>높은 신뢰도:</strong> 수천만 원대 보조사업 안내·시공 사진·상담폼을 한 페이지에 깔끔하게 구성</li>
+              <li><strong>영구적 업체 자산:</strong> 제작된 예약 페이지는 당근뿐 아니라 <strong>카카오톡·네이버 블로그·명함 QR</strong> 등 어디서나 재활용 가능</li>
+            </ul>
+          </div>
+
+          <div class="card-orange">
+            <p style="font-size:13px; color:#7c2d12;">
+              <strong>※ 당근 자체 채팅/예약 기능도 병행 지원:</strong> 당근 앱 안에서 바로 채팅으로 문의하는 고객도 놓치지 않도록 <strong>당근 채팅 자동응답 안내</strong>까지 함께 세팅해 드립니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. 월간 운영 로드맵 ==================== -->
+    <section class="section">
+      <div class="sec-kicker">04. OPERATION ROADMAP</div>
+      <h2 class="sec-title">체계적인 월간 홍보·운영 실행 로드맵</h2>
+      <p class="sec-sub">첫 달 1~2주 안에 홈페이지와 당근 세팅을 완료하고, 즉시 제주 지역 광고 집행 및 최적화에 돌입합니다.</p>
+
+      <div class="table-wrap">
+        <table class="roadmap">
+          <thead>
+            <tr>
+              <th style="width:16%;">추진 단계</th>
+              <th style="width:26%;">핵심 과업</th>
+              <th>세부 실행 내용</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1주차</strong><br /><span style="font-size:11.5px; color:var(--orange); font-weight:700;">기반 구축</span></td>
+              <td><strong>전용 예약 홈페이지 &amp;<br />비즈프로필 세팅</strong></td>
+              <td>
+                • 모바일 최적화 <strong>예약 상담 홈페이지(방문/내방 선택폼)</strong> 제작 및 실시간 알림 연동<br />
+                • LG 제주공조 당근 비즈프로필 개설/정비 및 예약 페이지 링크 연결<br />
+                • 당근 채팅 자동응답 템플릿 세팅
+              </td>
+            </tr>
+            <tr>
+              <td><strong>2주차</strong><br /><span style="font-size:11.5px; color:var(--orange); font-weight:700;">소재 제작·런칭</span></td>
+              <td><strong>신규 카드뉴스 제작 &amp;<br />2-Track 광고 개시</strong></td>
+              <td>
+                • 숙박업(Track A) / 사회복지시설(Track B) 당근 전용 고클릭 광고 소재 신규 제작<br />
+                • 제주 핵심 타겟 지역·연령 설정 후 소액 테스트 광고 집행 개시<br />
+                • 비즈프로필 첫 공식 소식 및 시공 사례 발행
+              </td>
+            </tr>
+            <tr>
+              <td><strong>3주차</strong><br /><span style="font-size:11.5px; color:var(--orange); font-weight:700;">운영·최적화</span></td>
+              <td><strong>주 2회 소식 발행 &amp;<br />광고 A/B 테스트</strong></td>
+              <td>
+                • 클릭률(CTR) 및 예약 전환 데이터 분석 → 반응 좋은 이미지·문구에 예산 집중<br />
+                • 반응 저조 소재 즉시 교체 및 타겟 지역 미세 조정<br />
+                • 보조금 Q&amp;A·시공 현장 스토리 정기 소식 업로드 (단골 확보)
+              </td>
+            </tr>
+            <tr>
+              <td><strong>4주차</strong><br /><span style="font-size:11.5px; color:var(--orange); font-weight:700;">성과 보고</span></td>
+              <td><strong>월간 성과 리포트 &amp;<br />익월 전략 수립</strong></td>
+              <td>
+                • 월간 핵심 지표(노출수·클릭수·클릭당 단가·실제 상담 예약 건수) 1페이지 요약 보고<br />
+                • 숙박업/복지시설별 반응 분석 및 다음 달 집중 공략 지역·신규 소재 기획
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div class="card-soft">
+          <span class="badge badge-navy">의뢰사(LG 제주공조) 협조 사항</span>
+          <h3>간단한 자료 공유만 해주세요</h3>
+          <ul class="clean-list">
+            <li>실제 제주 시공 현장 사진 (스마트폰 촬영본 3~5장 이상, 수시 공유 시 콘텐츠 품질 극대화)</li>
+            <li>사무실 내방 상담 시 안내할 제주 사무실 주소 및 상담 가능 시간</li>
+            <li>당근 비즈니스 계정 연동 및 테스트 광고비 충전</li>
+          </ul>
+        </div>
+        <div class="card-soft">
+          <span class="badge badge-teal">제주AI파트너 전담 영역</span>
+          <h3>기획부터 운영까지 원스톱 전담</h3>
+          <ul class="clean-list">
+            <li>전용 예약 상담 홈페이지 기획·디자인·개발 및 유지관리</li>
+            <li>당근 전용 광고 이미지·카드뉴스·소식 콘텐츠 매월 신규 제작</li>
+            <li>당근 광고 세팅·주간 효율 최적화·월간 성과 리포트 제출</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05. 견적 안내 ==================== -->
+    <section class="section">
+      <div class="sec-kicker">05. INVESTMENT &amp; TERMS</div>
+      <h2 class="sec-title">투명하고 부담 없는 올인원 견적 안내</h2>
+      <p class="sec-sub">별도의 초기 홈페이지 구축비 부담 없이, 월 정액으로 제작부터 당근 운영까지 한 번에 해결합니다.</p>
+
+      <div class="price-hero">
+        <div>
+          <span class="tag">초기 구축비 0원 · 올인원 패키지</span>
+          <h3>전용 예약 홈페이지 제작 + 당근마켓 홍보·운영</h3>
+          <div class="desc">기획 · 디자인 · 예약 상담폼 구축 · 주 2회 소식 · 광고 최적화 · 월간 리포트 일체 포함</div>
+        </div>
+        <div class="right">
+          <div class="amount">월 50만 원</div>
+          <div class="unit">VAT 별도 · 기본 3개월 운영 권장</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge badge-navy">월 50만 원 포함 내역</span>
+          <h3>추가 비용 없는 풀 패키지</h3>
+          <ul class="clean-list">
+            <li><strong>전용 예약 상담 홈페이지 제작</strong> (현장방문 / 사무실 내방 선택폼 + 실시간 알림)</li>
+            <li><strong>당근 비즈프로필 세팅</strong> 및 채팅 자동응답 구성</li>
+            <li><strong>당근 전용 광고 이미지·카드뉴스</strong> 전면 신규 제작 및 수시 교체</li>
+            <li><strong>비즈프로필 소식 주 2회</strong> 정기 작성 및 발행</li>
+            <li><strong>2-Track 지역 타겟 광고</strong> 세팅·주간 효율 최적화</li>
+            <li><strong>월간 성과 리포트</strong> 제공 (노출·클릭·예약 건수)</li>
+          </ul>
+        </div>
+
+        <div class="card-orange">
+          <span class="badge badge-orange">당근마켓 유료 광고비 (매체비)</span>
+          <h3>100% 투명한 고객사 직접 충전</h3>
+          <ul class="clean-list">
+            <li><strong>권장 시작 예산:</strong> 첫 달 <strong>월 20~30만 원 소액 테스트</strong> 권장</li>
+            <li><strong>투명한 운영 원칙:</strong> 광고비는 대행사가 중간에서 취하지 않고, <strong>LG 제주공조 당근 계정에 100% 실비 직접 충전</strong>하여 전액 지역 노출에만 사용합니다.</li>
+            <li><strong>유연한 조절:</strong> 첫 달 실제 상담 예약 반응을 확인하신 뒤, 원하실 때만 광고비를 증액하실 수 있습니다.</li>
+          </ul>
+          <div style="margin-top:12px; padding:10px 12px; background:#fff; border-radius:9px; font-size:12.5px; color:#7c2d12; border:1px dashed var(--orange-border);">
+            💡 <strong>참고:</strong> 전단지 인쇄·배포비에 해당하는 실비만 당근에 직접 충전하시고, 저희는 기획·홈페이지·디자인·관리 인건비만 합리적으로 받는 정직한 구조입니다.
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-orange">
+        <strong>📌 계약 및 정산 안내:</strong> 전용 예약 상담 홈페이지 제작 및 초기 세팅이 무상으로 포함되어 있으므로, 초기 홍보 효과 안착을 위해 <strong>기본 3개월 운영(월 50만 원)</strong>을 권장합니다. (현금영수증 / 2027년 1월부터 전자세금계산서 발행 가능)
+      </div>
+    </section>
+
+    <!-- ==================== 하단 CTA ==================== -->
+    <div class="cta-box">
+      <div>
+        <div class="kicker">NEXT STEP · 빠른 착수 가능</div>
+        <h3>제안 검토 후 회신 주시면, 즉시 1주차 세팅에 착수하겠습니다.</h3>
+        <p>세부 내용 조정 및 궁금하신 점은 언제든 편하게 연락 주세요. (제주AI파트너 김철수 대표)</p>
+      </div>
+      <div class="cta-btns">
+        <a class="cta-btn primary" href="tel:01033065540">📞 010-3306-5540 전화 상담</a>
+        <a class="cta-btn kakao" href="http://pf.kakao.com/_wMxjvX/chat" target="_blank" rel="noopener noreferrer">💬 카카오톡 1:1 문의</a>
+      </div>
+    </div>
+
+    <footer class="doc-footer">
+      <span>제안사 : 제주AI파트너 (대표 김철수 · 사업자등록번호 110-22-77128)</span>
+      <span>제주특별자치도 제주시 월산남길 60-7 · www.jejuaipartner.com</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>
