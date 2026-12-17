@@ -139,72 +139,14 @@
 <body>
   <header>
     <div>
-      <div class="brand">🔥 제주AI파트너 쇼츠 마스터 대시보드 — 광고비 0원 AI 검색 1등</div>
-      <div class="sub">구글 플로우 신규 2씬 + 공용 재활용 4씬 완비 (약 26초) · 대표 직통 010-3306-5540</div>
+      <div class="brand">📱 제주AI파트너 모바일 쇼츠 발행기 — 광고비 0원 AI 검색 1등</div>
+      <div class="sub">모바일 전용 STEP 4 원클릭 발행 · 대표 직통 010-3306-5540</div>
     </div>
     <button class="btn btn-emerald" onclick="copyText('https://www.jejuaipartner.com/docs/latest_shorts.html', '모바일 발행 링크')">📱 모바일 발행 링크 복사</button>
   </header>
 
   <main class="container">
-    <!-- STEP 1 -->
-    <section class="section">
-      <div class="sec-head">
-        <h2 class="sec-title">STEP 1. 브루(Vrew) 원스톱 나레이션 대본 (6씬 · 약 26초)</h2>
-        <button class="btn" onclick="copyById('vrew-script', '브루 대본')">📋 브루 대본 원클릭 복사</button>
-      </div>
-      <pre id="vrew-script">광고비 1원도 안 내고 네이버·구글 맨 위에 뜨는 법, 딱 20초만 보세요.
-
-제가 만든 사이트인데, 검색하면 유료 광고보다 더 위에 AI가 1등으로 추천합니다.
-
-요즘 블로그, 파워링크 돈 아무리 써도 AI 답변에 안 나오면 손님 다 놓칩니다.
-
-비결은 딱 하나! AI가 내 업체 정보를 정확히 읽어가는 구조로 만드는 겁니다.
-
-한 번만 제대로 세팅해 두면, 24시간 AI가 무료 영업사원이 됩니다.
-
-우리 업체도 AI 추천 1등 되는지 궁금하다면 지금 바로 연락 주세요.</pre>
-    </section>
-
-    <!-- STEP 2 -->
-    <section class="section">
-      <div class="sec-head">
-        <div>
-          <h2 class="sec-title">STEP 2 &amp; 2.5. 브루 자막 ↔ 영상 컷 1:1 매칭표</h2>
-          <span class="badge">🎬 scene1 ~ scene6 영상 파일 100% 완비 — ref_photos에서 순서대로 바로 브루 투입!</span>
-        </div>
-        <button class="btn btn-ghost" onclick="copyById('vrew-agent-prompt', '브루 AI 일괄 지시문')">🤖 브루 AI 일괄 지시문 복사</button>
-      </div>
-      <table>
-        <thead>
-          <tr><th>씬</th><th>ref_photos 파일명</th><th>대사 (브루 나레이션 위치)</th><th>황금 요약 자막 (10자 이내)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>1</td><td>scene1_구글AI_1등.mp4</td><td>광고비 1원도 안 내고 네이버·구글 맨 위에 뜨는 법, 딱 20초만 보세요.</td><td>광고비 0원 / 맨 위 노출</td></tr>
-          <tr><td>2</td><td>scene2_네이버AI_1등.mp4</td><td>제가 만든 사이트인데, 검색하면 유료 광고보다 더 위에 AI가 1등으로 추천합니다.</td><td>광고보다 위 / AI 추천 1등</td></tr>
-          <tr><td>3</td><td>scene3_clip02_고민사장님.mp4</td><td>요즘 블로그, 파워링크 돈 아무리 써도 AI 답변에 안 나오면 손님 다 놓칩니다.</td><td>AI 답변 없으면 / 손님 뺏김</td></tr>
-          <tr><td>4</td><td>scene4_clip03_오피스작업.mp4</td><td>비결은 딱 하나! AI가 내 업체 정보를 정확히 읽어가는 구조로 만드는 겁니다.</td><td>AI가 읽는 / 홈페이지 구조</td></tr>
-          <tr><td>5</td><td>scene5_clip06_매장미소.mp4</td><td>한 번만 제대로 세팅해 두면, 24시간 AI가 무료 영업사원이 됩니다.</td><td>24시간 무료 / AI 영업사원</td></tr>
-          <tr><td>6</td><td>scene6_clip04_모바일스크롤.mp4</td><td>우리 업체도 AI 추천 1등 되는지 궁금하다면 지금 바로 연락 주세요.</td><td>지금 바로 상담하세요</td></tr>
-          <tr><td>7 (엔딩)</td><td>scene7_공식엔딩_4초.mp4</td><td>(대사 없이 맨 뒤에 4초 엔딩 클립만 추가!)</td><td>제주AI파트너 · 010-3306-5540</td></tr>
-        </tbody>
-      </table>
-      <div style="margin-top:12px;">
-        <pre id="vrew-agent-prompt">자막 키워드에 #fcc800 포인트, 강조 지점에 딩동 효과음, 배경음악은 추천곡으로 교체하고 영상 전체 구간 빈틈없이 깔아줘.</pre>
-      </div>
-    </section>
-
-    <!-- STEP 3 -->
-    <section class="section">
-      <div class="sec-head">
-        <h2 class="sec-title">STEP 3. 브루 · 캡컷 마감 체크리스트</h2>
-      </div>
-      <label class="check-item"><input type="checkbox" /> 브루 [화면 전환] → <b>디졸브 0.3초</b> → [모든 장면에 적용] (무음 구간 0.1초 이하 컷)</label>
-      <label class="check-item"><input type="checkbox" /> 0초 시작 자막에 <b>Whoosh</b> SFX / BGM 볼륨 12~15% (오디오 더킹)</label>
-      <label class="check-item"><input type="checkbox" /> 맨 뒤에 <code>scene7_공식엔딩_4초.mp4</code> 연결 (코트라 볼드체 + 아웃트로 <b>축소 2</b>)</label>
-      <label class="check-item"><input type="checkbox" /> 상단 노란 요약 자막(<code>#FFE600</code> + 검은 외곽선) 화면 상단 20% 고정</label>
-    </section>
-
-    <!-- STEP 4 -->
+    <!-- STEP 4 (모바일 전용) -->
     <section class="section">
       <div class="sec-head">
         <div>
